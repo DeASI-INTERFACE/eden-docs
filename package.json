@@ -1,6 +1,7 @@
 {
   "type": "module",
   "dependencies": {
+    "@vercel/analytics": "^2.0.1",
     "react": "^19.2.5",
     "react-dom": "^19.2.5",
     "vite": "^8.0.0",
